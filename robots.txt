@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sikca.com.tr/sitemap.xml

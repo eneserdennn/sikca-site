@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{margin:0;background:#F6F3F4;color:#1B1C20;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:#C42A5E}a:hover{color:#9E1F4A}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header.wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:24px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#1B1C20}
+.row{display:flex;gap:4px;padding:6px 8px;border:2.5px solid #D6336C;border-radius:14px;background:#fff}
+.bub{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;border:2.5px solid #D6336C;color:#D6336C;font-family:Archivo,sans-serif;font-weight:800;font-size:13px}
+.fill{border-color:#23252B;background:repeating-linear-gradient(48deg,#23252B 0 3px,#5C5F68 3px 4px);color:transparent}
+.name{font-family:Archivo,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em}
+header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;font-weight:600}
+header nav a{color:#1B1C20;text-decoration:none;padding:12px 0}
+header nav a[aria-current]{color:#C42A5E}
+main{background:#fff;border-radius:28px;padding:clamp(24px,5vw,48px);margin-top:8px;box-shadow:0 6px 20px rgba(35,37,43,.06)}
+h1{margin:0 0 6px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(32px,6vw,46px);line-height:1.08;letter-spacing:-.02em}
+h2{margin:36px 0 8px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px;line-height:1.2}
+p,ul,ol{margin:0 0 14px;color:#33363D}
+li{margin-bottom:6px}
+.date{color:#5C5F68;font-size:15px;margin-bottom:24px}
+.note{background:#F6F3F4;border-radius:22px;padding:16px 20px;margin:20px 0}
+.mail{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#D6336C;color:#fff;font-weight:700;text-decoration:none;margin:6px 0 10px}
+.mail:hover{color:#fff;background:#C42A5E}
+footer.wrap{padding-top:28px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:14px;color:#5C5F68}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer a{padding:10px 0;display:inline-block}
